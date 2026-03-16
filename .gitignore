@@ -1,5 +1,7 @@
 node_modules/
 .preview/
+.vercel/
+.output/
 .env
 contracts/__pycache__/
 *.pyc

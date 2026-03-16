@@ -84,6 +84,19 @@ Open `http://localhost:3000` in your browser.
 
 If you start the app without any GenLayer credentials, it automatically falls back to a local demo analyzer so the UI is still previewable.
 
+## Deploy on Vercel
+
+This repo is Vercel-compatible:
+
+- Files in `public/` are served as the frontend
+- `api/health.js` and `api/analyze.js` are deployed as Node.js Vercel Functions
+- `vercel.json` increases the analysis function timeout and includes the Python contract source when auto-deploy is enabled
+
+Recommended Vercel environment variables:
+
+- `GENLAYER_MOCK_MODE=true` for a UI-only demo deployment
+- or set `GENLAYER_RPC_URL`, `GENLAYER_CONTRACT_ADDRESS`, and any other GenLayer variables for live contract calls
+
 ## How the analysis flow works
 
 1. The browser posts proposal text to `POST /api/analyze`.
