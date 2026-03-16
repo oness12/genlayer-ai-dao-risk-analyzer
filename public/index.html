@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GenLayer AI DAO Risk Analyzer</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <p class="eyebrow">GenLayer Demo</p>
+        <h1>AI DAO Risk Analyzer</h1>
+        <p class="intro">
+          Paste a DAO proposal and let a GenLayer intelligent contract classify the governance risk.
+        </p>
+
+        <label for="proposal" class="label">DAO Proposal</label>
+        <textarea
+          id="proposal"
+          name="proposal"
+          rows="12"
+          placeholder="Example: Transfer 250,000 USDC from the treasury to fund a six-week growth campaign managed by a newly formed committee..."
+        ></textarea>
+
+        <button id="analyzeButton" type="button">Analyze Risk</button>
+
+        <section id="result" class="result is-hidden" aria-live="polite">
+          <p class="result-label">Risk Level</p>
+          <h2 id="riskLevel">-</h2>
+          <p class="result-label">Explanation</p>
+          <p id="explanation">-</p>
+        </section>
+
+        <p id="status" class="status"></p>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+  </html>
