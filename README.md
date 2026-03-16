@@ -1,6 +1,12 @@
 # GenLayer AI DAO Risk Analyzer
 
-This project is a minimal educational demo that shows how a GenLayer intelligent contract can analyze DAO governance proposals and return an AI-generated risk assessment.
+Minimal GenLayer demo app for AI-powered DAO proposal risk analysis with a Python intelligent contract, an Express API, and a simple frontend.
+
+![GenLayer AI DAO Risk Analyzer preview](./docs/preview.svg)
+
+## Overview
+
+This project shows how a GenLayer intelligent contract can analyze DAO governance proposals and return an AI-generated risk assessment.
 
 ## What the app does
 

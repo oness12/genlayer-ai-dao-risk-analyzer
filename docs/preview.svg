@@ -1,0 +1,64 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="92" y1="54" x2="1086" y2="704" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F3EA" />
+      <stop offset="1" stop-color="#DBE7F2" />
+    </linearGradient>
+    <linearGradient id="button" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1F7A5A" />
+      <stop offset="1" stop-color="#267A8D" />
+    </linearGradient>
+    <filter id="shadow" x="116" y="80" width="968" height="600" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix" />
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha" />
+      <feOffset dy="18" />
+      <feGaussianBlur stdDeviation="20" />
+      <feComposite in2="hardAlpha" operator="out" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0.121569 0 0 0 0 0.160784 0 0 0 0 0.2 0 0 0 0.12 0" />
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1" />
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape" />
+    </filter>
+  </defs>
+  <rect width="1200" height="760" rx="28" fill="url(#bg)" />
+  <circle cx="170" cy="118" r="120" fill="#FFFFFF" fill-opacity="0.55" />
+  <g filter="url(#shadow)">
+    <rect x="156" y="102" width="888" height="520" rx="28" fill="#FFFCF6" fill-opacity="0.92" />
+    <rect x="156.5" y="102.5" width="887" height="519" rx="27.5" stroke="#333F48" stroke-opacity="0.14" />
+  </g>
+  <text fill="#1F7A5A" xml:space="preserve" style="white-space: pre" font-family="Segoe UI" font-size="15" font-weight="700" letter-spacing="0.16em">
+    <tspan x="206" y="162.18">GENLAYER DEMO</tspan>
+  </text>
+  <text fill="#1F2933" xml:space="preserve" style="white-space: pre" font-family="Segoe UI" font-size="50" font-weight="700" letter-spacing="-0.03em">
+    <tspan x="206" y="219.09">AI DAO Risk Analyzer</tspan>
+  </text>
+  <text fill="#52606D" xml:space="preserve" style="white-space: pre" font-family="Segoe UI" font-size="22" font-weight="400">
+    <tspan x="206" y="262.008">Paste a DAO proposal and let a GenLayer intelligent contract classify governance risk.</tspan>
+  </text>
+  <text fill="#52606D" xml:space="preserve" style="white-space: pre" font-family="Segoe UI" font-size="14" font-weight="700" letter-spacing="0.08em">
+    <tspan x="206" y="318.052">DAO PROPOSAL</tspan>
+  </text>
+  <rect x="206" y="340" width="788" height="206" rx="18" fill="white" fill-opacity="0.86" />
+  <rect x="206.5" y="340.5" width="787" height="205" rx="17.5" stroke="#52606D" stroke-opacity="0.25" />
+  <text fill="#1F2933" xml:space="preserve" style="white-space: pre" font-family="Segoe UI" font-size="21" font-weight="400">
+    <tspan x="232" y="390.008">Allocate 250,000 USDC from the DAO treasury to fund a six week growth campaign</tspan>
+    <tspan x="232" y="420.008">managed by a newly formed marketing committee. The committee will run</tspan>
+    <tspan x="232" y="450.008">influencer partnerships, paid social advertising, and community engagement</tspan>
+    <tspan x="232" y="480.008">initiatives to increase protocol adoption.</tspan>
+  </text>
+  <rect x="206" y="572" width="165" height="56" rx="28" fill="url(#button)" />
+  <text fill="white" xml:space="preserve" style="white-space: pre" font-family="Segoe UI" font-size="18" font-weight="700">
+    <tspan x="244" y="607.008">Analyze Risk</tspan>
+  </text>
+  <rect x="704" y="572" width="290" height="112" rx="20" fill="#F0F7F4" />
+  <rect x="704.5" y="572.5" width="289" height="111" rx="19.5" stroke="#1F7A5A" stroke-opacity="0.16" />
+  <text fill="#52606D" xml:space="preserve" style="white-space: pre" font-family="Segoe UI" font-size="13" font-weight="700" letter-spacing="0.08em">
+    <tspan x="730" y="606.334">RISK LEVEL</tspan>
+  </text>
+  <text fill="#1F2933" xml:space="preserve" style="white-space: pre" font-family="Segoe UI" font-size="34" font-weight="700">
+    <tspan x="730" y="646.148">Medium</tspan>
+  </text>
+  <text fill="#52606D" xml:space="preserve" style="white-space: pre" font-family="Segoe UI" font-size="16" font-weight="400">
+    <tspan x="730" y="670.82">Large treasury transfer with a newly formed</tspan>
+    <tspan x="730" y="692.82">committee and limited ROI detail.</tspan>
+  </text>
+</svg>
