@@ -4,6 +4,12 @@ Minimal GenLayer demo app for AI-powered DAO proposal risk analysis with a Pytho
 
 ![GenLayer AI DAO Risk Analyzer preview](./docs/preview.svg)
 
+## Live demo
+
+Open the deployed app here:
+
+https://genlayer-ai-dao-risk-analyzer.vercel.app/
+
 ## Overview
 
 This project shows how a GenLayer intelligent contract can analyze DAO governance proposals and return an AI-generated risk assessment.
@@ -74,13 +80,13 @@ npm run deploy:contract
 
 The script prints the contract address. Copy that value into `.env` as `GENLAYER_CONTRACT_ADDRESS`.
 
-## Run the app
+## Run locally
 
 ```bash
 npm start
 ```
 
-Open `http://localhost:3000` in your browser.
+For local development, open `http://localhost:3000` in your browser.
 
 If you start the app without any GenLayer credentials, it automatically falls back to a local demo analyzer so the UI is still previewable.
 
