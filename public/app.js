@@ -1,5 +1,7 @@
 const proposalInput = document.querySelector("#proposal");
 const analyzeButton = document.querySelector("#analyzeButton");
+const buttonText = document.querySelector("#buttonText");
+const buttonSpinner = document.querySelector("#buttonSpinner");
 const resultCard = document.querySelector("#result");
 const riskLevel = document.querySelector("#riskLevel");
 const explanation = document.querySelector("#explanation");
@@ -7,7 +9,12 @@ const status = document.querySelector("#status");
 
 function setLoadingState(isLoading) {
   analyzeButton.disabled = isLoading;
-  analyzeButton.textContent = isLoading ? "Analyzing..." : "Analyze Risk";
+  buttonText.textContent = isLoading ? "Analyzing..." : "Analyze Risk";
+  if (isLoading) {
+    buttonSpinner.classList.remove("is-hidden");
+  } else {
+    buttonSpinner.classList.add("is-hidden");
+  }
 }
 
 async function analyzeProposal() {

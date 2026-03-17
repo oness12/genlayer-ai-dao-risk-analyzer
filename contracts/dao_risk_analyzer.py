@@ -38,6 +38,12 @@ Proposal:
         # GenLayer compares validator outputs on the model response.
         result = gl.eq_principle.strict_eq(run_llm)
 
+        if not isinstance(result, dict):
+            return json.dumps({
+                "risk_level": "Medium",
+                "explanation": "The AI model returned an invalid response format, so a medium-risk default was applied."
+            })
+
         risk_level = str(result.get("risk_level", "")).strip().title()
         if risk_level not in ("Low", "Medium", "High"):
             risk_level = "Medium"
