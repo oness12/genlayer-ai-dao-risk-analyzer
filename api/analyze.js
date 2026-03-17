@@ -2,38 +2,13 @@ import "dotenv/config";
 
 import { getAnalysisResponse } from "../server/apiHandlers.js";
 
-function jsonResponse(body, status = 200) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: {
-      "content-type": "application/json"
-    }
-  });
-}
+export default async function handler(req, res) {
+  if (req.method === "POST") {
+    const proposal = req.body?.proposal;
+    const result = await getAnalysisResponse(proposal);
 
-async function parseRequestBody(request) {
-  try {
-    return await request.json();
-  } catch {
-    return {};
+    res.status(result.status).json(result.body);
+  } else {
+    res.status(405).json({ error: "Method not allowed." });
   }
-}
-
-export async function POST(request) {
-  const body = await parseRequestBody(request);
-  const result = await getAnalysisResponse(body.proposal);
-
-  return jsonResponse(result.body, result.status);
-}
-
-export async function GET() {
-  return jsonResponse({ error: "Method not allowed." }, 405);
-}
-
-export default async function handler(request) {
-  if (request.method === "POST") {
-    return POST(request);
-  }
-
-  return GET();
 }
